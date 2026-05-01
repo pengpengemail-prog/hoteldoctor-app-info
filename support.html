@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TOMI HotelDoctor 技术支持</title>
+  <meta name="description" content="TOMI HotelDoctor 技术支持页面，包含产品定位、常见问题、数据边界与联系信息。">
+  <style>
+    :root {
+      --bg: #f6f3ee;
+      --paper: rgba(255, 255, 255, 0.9);
+      --text: #171717;
+      --muted: #666155;
+      --line: rgba(23, 23, 23, 0.08);
+      --accent: #9f7a45;
+      --shadow: 0 24px 80px rgba(33, 26, 18, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "PingFang SC", "Noto Sans SC", "Helvetica Neue", sans-serif;
+      color: var(--text);
+      line-height: 1.72;
+      background:
+        radial-gradient(circle at top left, rgba(159, 122, 69, 0.12), transparent 34%),
+        radial-gradient(circle at bottom right, rgba(44, 59, 91, 0.10), transparent 28%),
+        var(--bg);
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 56px 24px 72px;
+    }
+    .hero, .card {
+      background: var(--paper);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+    }
+    .hero {
+      padding: 42px 40px 36px;
+      margin-bottom: 24px;
+    }
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(159, 122, 69, 0.12);
+      color: var(--accent);
+      font-size: 13px;
+      letter-spacing: 0.08em;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(32px, 5vw, 52px);
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+    }
+    .lead, .updated {
+      color: var(--muted);
+      margin: 0;
+    }
+    .updated { margin-top: 16px; font-size: 14px; }
+    .card {
+      padding: 10px 28px;
+    }
+    section {
+      padding: 24px 4px;
+      border-top: 1px solid var(--line);
+    }
+    section:first-child { border-top: 0; }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 22px;
+      letter-spacing: -0.02em;
+    }
+    p { margin: 0 0 10px; }
+    ul {
+      margin: 10px 0 0 0;
+      padding-left: 20px;
+    }
+    li { margin: 8px 0; }
+    .footer {
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    a { color: inherit; }
+    @media (max-width: 720px) {
+      .hero { padding: 30px 24px; }
+      .card { padding: 8px 18px; }
+      .wrap { padding: 20px 14px 44px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="eyebrow">TOMI HOTELDOCTOR SUPPORT</div>
+      <h1>TOMI HotelDoctor 技术支持</h1>
+      <p class="lead">TOMI HotelDoctor 是一款面向酒店经营者的数智化经营诊断工具，帮助完成经营数据录入、经营判断、问题归因与整改跟进。</p>
+      <p class="updated">最后更新日期：2026年5月1日</p>
+    </header>
+
+    <article class="card">
+      <section>
+        <h2>1. 产品定位</h2>
+        <p>TOMI HotelDoctor 主要服务于酒店经营管理场景，用于酒店经营数据录入、经营健康诊断、根因分析与整改建议生成。</p>
+      </section>
+
+      <section>
+        <h2>2. 常见问题</h2>
+        <p><strong>App 是否需要联网？</strong></p>
+        <p>核心诊断与经营数据处理以设备本地完成为主。购买、恢复购买等订阅相关流程会调用 Apple 官方服务。</p>
+        <p><strong>我的酒店经营数据会被上传吗？</strong></p>
+        <p>当前版本不会主动上传你录入的酒店经营数据，也不提供云同步和后台托管能力。</p>
+        <p><strong>为什么订阅或恢复购买时会出现联网行为？</strong></p>
+        <p>因为订阅购买、恢复购买和交易状态校验由 Apple 官方 App Store 体系完成，这属于 Apple 支付服务的必要通信。</p>
+        <p><strong>数据误填后怎么办？</strong></p>
+        <p>你可以在 App 内重新编辑酒店档案和经营数据，系统会基于最新录入内容重新生成诊断结果。</p>
+      </section>
+
+      <section>
+        <h2>3. 使用建议</h2>
+        <ul>
+          <li>先完成酒店基础资料和经营数据录入</li>
+          <li>再查看首页诊断摘要与重点根因</li>
+          <li>对照系统建议逐项执行整改动作</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. 支持范围</h2>
+        <ul>
+          <li>App 使用问题</li>
+          <li>订阅恢复与显示问题</li>
+          <li>经营数据录入与诊断流程问题</li>
+          <li>报告与页面显示异常问题</li>
+        </ul>
+      </section>
+    </article>
+
+    <p class="footer">如需联系支持，请发送邮件至：<a href="mailto:pengpengemail@gmail.com">pengpengemail@gmail.com</a> ｜ <a href="./product-overview.html">产品介绍</a> ｜ <a href="./privacy-policy.html">隐私政策</a></p>
+  </main>
+</body>
+</html>

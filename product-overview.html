@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TOMI HotelDoctor | 酒店经营诊断工具</title>
+  <meta name="description" content="TOMI HotelDoctor 面向酒店经营管理场景，提供快速诊断、风险识别、问题归因、任务整合与报告输出。">
+  <style>
+    :root {
+      --bg: #f4f1eb;
+      --text: #171717;
+      --muted: #625c51;
+      --panel: rgba(255, 255, 255, 0.82);
+      --line: rgba(23, 23, 23, 0.08);
+      --accent: #9d7a48;
+      --accent-deep: #242a37;
+      --shadow: 0 30px 100px rgba(34, 25, 14, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--text);
+      font-family: "PingFang SC", "Noto Sans SC", "Helvetica Neue", sans-serif;
+      background:
+        radial-gradient(circle at 15% 0%, rgba(157, 122, 72, 0.14), transparent 30%),
+        radial-gradient(circle at 100% 20%, rgba(36, 42, 55, 0.12), transparent 24%),
+        linear-gradient(180deg, #f7f4ef 0%, #f2eee7 100%);
+    }
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 32px 20px 72px;
+    }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 56px;
+      border-radius: 34px;
+      background:
+        linear-gradient(135deg, rgba(255,255,255,0.88), rgba(255,255,255,0.74)),
+        linear-gradient(135deg, #e9decf, #f5f0e8 55%, #e1e6ee);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -120px;
+      top: -80px;
+      width: 420px;
+      height: 420px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(157, 122, 72, 0.18), transparent 62%);
+      pointer-events: none;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(157, 122, 72, 0.12);
+      color: var(--accent);
+      font-size: 13px;
+      letter-spacing: 0.08em;
+    }
+    h1 {
+      margin: 18px 0 14px;
+      max-width: 760px;
+      font-size: clamp(38px, 6vw, 72px);
+      line-height: 0.98;
+      letter-spacing: -0.05em;
+    }
+    .sub {
+      max-width: 760px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.75;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 22px;
+      max-width: 760px;
+    }
+    .stat, .card {
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: var(--panel);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 18px 60px rgba(28, 22, 15, 0.08);
+    }
+    .stat {
+      padding: 18px 20px;
+    }
+    .stat strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 15px;
+      color: var(--accent-deep);
+    }
+    .stat span {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+    .section {
+      margin-top: 22px;
+      padding: 30px;
+    }
+    .section h2 {
+      margin: 0 0 18px;
+      font-size: 28px;
+      letter-spacing: -0.03em;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .card {
+      padding: 22px;
+    }
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 20px;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.76;
+    }
+    .footer {
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    a { color: inherit; }
+    @media (max-width: 900px) {
+      .cards { grid-template-columns: 1fr; }
+      .grid { grid-template-columns: 1fr; }
+      .hero { padding: 30px 22px; }
+      .section { padding: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">HOTELDOCTOR</div>
+      <h1>把酒店经营问题说清楚，也把动作顺序排清楚。</h1>
+      <p class="sub">TOMI HotelDoctor 面向酒店经营管理场景，帮助使用者基于经营数据快速识别风险、分析问题成因，并输出更清晰的诊断判断、优先级建议与后续执行线索。</p>
+
+      <div class="grid">
+        <div class="stat">
+          <strong>快速诊断</strong>
+          <span>围绕关键经营指标形成初步判断，帮助用户更快进入问题定位阶段。</span>
+        </div>
+        <div class="stat">
+          <strong>问题归因</strong>
+          <span>从数据波动、异常信号与经营症状出发，辅助拆解问题来源与影响范围。</span>
+        </div>
+        <div class="stat">
+          <strong>行动优先级</strong>
+          <span>将关注点从“看懂数据”推进到“先做什么、后做什么”的执行排序。</span>
+        </div>
+        <div class="stat">
+          <strong>报告表达</strong>
+          <span>让诊断结论、建议重点与经营上下文更易理解、复盘和沟通。</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stat">
+      <h2>当前版本聚焦的能力</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>经营诊断</h3>
+          <p>针对酒店经营场景，围绕数据录入、诊断生成、结果展示与报告输出建立完整使用路径。</p>
+        </article>
+        <article class="card">
+          <h3>深度分析</h3>
+          <p>帮助用户从表层结果进一步追踪异常线索，理解问题结构、影响维度与潜在改进方向。</p>
+        </article>
+        <article class="card">
+          <h3>订阅与服务体验</h3>
+          <p>当前版本包含订阅相关流程，并围绕产品稳定性、页面表现与文案清晰度持续优化。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section stat">
+      <h2>数据处理边界</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>本地优先</h3>
+          <p>当前版本核心数据以设备本地处理为主，不依赖酒店经营数据云端服务。</p>
+        </article>
+        <article class="card">
+          <h3>交易场景联网</h3>
+          <p>仅在购买订阅、恢复购买与校验交易状态等官方支付场景发生必要通信。</p>
+        </article>
+        <article class="card">
+          <h3>透明说明</h3>
+          <p>如未来接入新的联网能力、云同步或数据功能，将同步更新相关说明与隐私政策。</p>
+        </article>
+      </div>
+    </section>
+
+    <p class="footer">反馈联系：<a href="mailto:pengpengemail@gmail.com">pengpengemail@gmail.com</a> ｜ <a href="./privacy-policy.html">隐私政策</a> ｜ <a href="./support.html">技术支持</a></p>
+  </main>
+</body>
+</html>
