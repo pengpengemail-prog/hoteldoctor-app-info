@@ -101,7 +101,7 @@
       <div class="eyebrow">TOMI HOTELDOCTOR PRIVACY</div>
       <h1>TOMI HotelDoctor 隐私政策</h1>
       <p class="lead">TOMI HotelDoctor 是一款服务于酒店经营分析与诊断场景的专业工具。当前版本以设备本地处理为主，不依赖云端酒店数据服务。</p>
-      <p class="updated">最后更新日期：2026年4月25日</p>
+      <p class="updated">最后更新日期：2026年12月3日</p>
     </header>
 
     <article class="card">
@@ -121,13 +121,13 @@
 
       <section>
         <h2>3. 哪些场景会发生联网</h2>
-        <p>TOMI HotelDoctor 的核心诊断能力不依赖联网，但在以下官方场景中，系统可能与 Apple 提供的服务进行必要通信：</p>
+        <p>TOMI HotelDoctor 的核心诊断能力不依赖联网。购买订阅、恢复购买和校验交易时，设备会与 Apple 服务通信：</p>
         <ul>
           <li>购买订阅</li>
           <li>恢复购买</li>
           <li>校验 App Store 交易状态</li>
         </ul>
-        <p>上述通信由 Apple 官方支付与订阅体系完成，不用于上传你的酒店经营数据。</p>
+        <p>当你主动下载离线诊断模型时，设备会连接 <code>huggingface.co</code> 请求模型文件。该服务可能收到处理请求所需的 IP 地址、请求标头等连接信息。下载请求不包含你的酒店经营数据。Apple 订阅通信也不用于上传这些数据。</p>
       </section>
 
       <section>
